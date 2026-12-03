@@ -1,0 +1,10 @@
+{
+  "app": {
+    "bundleName": "com.kejian.clock",
+    "vendor": "Kejian",
+    "versionCode": 7,
+    "versionName": "0.7.0",
+    "icon": "$media:clock_icon",
+    "label": "翻页时钟.Xi"
+  }
+}

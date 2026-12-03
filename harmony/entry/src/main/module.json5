@@ -1,0 +1,30 @@
+{
+  "module": {
+    "name": "entry",
+    "type": "entry",
+    "mainElement": "EntryAbility",
+    "description": "桌面时钟和专注计时",
+    "deviceTypes": ["phone", "tablet"],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "abilities": [{
+      "name": "EntryAbility",
+      "srcEntry": "./ets/entryability/EntryAbility.ets",
+      "description": "桌面时钟和专注计时",
+      "icon": "$media:clock_icon",
+      "label": "翻页时钟.Xi",
+      "startWindowIcon": "$media:clock_icon",
+      "startWindowBackground": "$color:start_window_background",
+      "exported": true,
+      "skills": [{ "entities": ["entity.system.home"], "actions": ["ohos.want.action.home"] }]
+    }],
+    "extensionAbilities": [{
+      "name": "ClockFormAbility",
+      "srcEntry": "./ets/widget/ClockFormAbility.ets",
+      "label": "翻页时钟.Xi",
+      "type": "form",
+      "metadata": [{ "name": "ohos.extension.form", "resource": "$profile:form_config" }]
+    }]
+  }
+}

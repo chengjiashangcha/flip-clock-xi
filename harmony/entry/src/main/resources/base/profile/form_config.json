@@ -1,0 +1,14 @@
+{
+  "forms": [{
+    "name": "kejian_clock",
+    "displayName": "翻页时钟.Xi",
+    "description": "在桌面查看当前时间",
+    "src": "./ets/widget/ClockCard.ets",
+    "uiSyntax": "arkts",
+    "isDefault": true,
+    "isDynamic": true,
+    "updateEnabled": false,
+    "defaultDimension": "2*2",
+    "supportDimensions": ["2*2"]
+  }]
+}
